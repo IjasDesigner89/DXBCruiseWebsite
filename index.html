@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DXBCruise Safari website demo</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Tajawal:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;font:16px/1.55 Sora,Tajawal,system-ui,sans-serif;background:#061526;color:#eaf4fb;display:flex;flex-direction:column}
+main{flex:1;max-width:1100px;width:100%;margin:auto;padding:48px 20px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.08;letter-spacing:-.03em;margin:0 0 10px}
+p{color:#9db3c6;margin:0 0 32px;max-width:60ch}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+a.c{display:block;text-decoration:none;color:inherit;border-radius:28px;overflow:hidden;background:#0c2236;border:1px solid #1b3a55;transition:transform .3s,box-shadow .3s}
+a.c:hover,a.c:focus-visible{transform:translateY(-4px);box-shadow:0 30px 60px -30px #000;outline:none;border-color:#38bdf8}
+a.c img{display:block;width:100%;height:220px;object-fit:cover}
+.b{padding:20px 22px 24px}
+.b h2{margin:0 0 6px;font-size:24px}
+.b span{color:#9db3c6;font-size:15px}
+.b b{display:inline-flex;margin-top:16px;padding:12px 20px;border-radius:999px;background:#f97316;color:#0b1b2b}
+footer{text-align:center;padding:20px;color:#9db3c6;font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<h1>DXBCruise Safari website demo</h1>
+<p>Two homepage designs for Dubai boat rides, cruises and day packages. Both work on mobile and desktop, in English and Arabic. Booking and payment are demo screens only.</p>
+<div class="g">
+ <a class="c" href="template-1/"><img src="template-1/img/hero-600.webp" alt="Dubai Marina skyline"><div class="b"><h2>Template 1: Coastal</h2><span>Light coastal look with a photo collage banner, ride slider, package picker and route map.</span><br><b>Open template 1</b></div></a>
+ <a class="c" href="template-2/"><img src="template-2/img/marinayacht-600.webp" alt="Sailing in Dubai Marina"><div class="b"><h2>Template 2: Sail and wave</h2><span>Animated sail-and-wave brand with real-sea waves, a trip planner, tilting ride cards and 4 banner styles.</span><br><b>Open template 2</b></div></a>
+</div>
+</main>
+<footer>Demo preview. Photos from Wikimedia Commons, credited in each template's footer.</footer>
+</body>
+</html>
